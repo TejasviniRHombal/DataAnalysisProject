@@ -3,7 +3,7 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 
 #step 1 : upload the data
-data = pd.read_csv("/Users/tejasvinirhombal/Desktop/Netcraft/district_level_latest.csv")
+data = pd.read_csv("Datasets/district_level_latest.csv")
 #print(data)
 
 #step 2 :  top 5 data will be display

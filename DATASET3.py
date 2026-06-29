@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 #step 1 : upload the data
-data=pd.read_csv("/Users/tejasvinirhombal/Desktop/Netcraft/Indian_Traffic_Violations.csv")
+data=pd.read_csv("Datasets/Indian_Traffic_Violations.csv")
 #print(data)
 
 #step 2 :  top 5 data will be display
